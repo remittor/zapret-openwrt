@@ -5,9 +5,11 @@
 [![Donations Page](https://github.com/andry81-cache/gh-content-static-cache/raw/master/common/badges/donate/donate.svg)](https://github.com/remittor/donate)
 # zapret-openwrt
 
-Zapret is not a VPN! Zapret is an Anti-DPI utility!
+## Для установки и настройки воспользуйтесь [Zapret Manager](https://github.com/StressOzz/Zapret-Manager)
 
-### Для установки и настройки можете воспользоваться [Zapret Manager](https://github.com/StressOzz/Zapret-Manager)
+[<img width="475" height="151" alt="image" src="https://github.com/user-attachments/assets/01029122-0c83-4113-8a23-e6d5204a4cda" />](https://github.com/StressOzz/StressKVN)
+
+---
 
 [Instructions for installing](https://github.com/remittor/zapret-openwrt/wiki)
 
@@ -17,6 +19,9 @@ Zapret is not a VPN! Zapret is an Anti-DPI utility!
 
 ![image](https://github.com/user-attachments/assets/b79940b3-6a0d-4310-bd58-e461be004397)
 
+## Donations
+
+[![Donations Page](https://github.com/andry81-cache/gh-content-static-cache/raw/master/common/badges/donate/donate.svg)](https://github.com/remittor/donate)
 ## Donations
 
 [![Donations Page](https://github.com/andry81-cache/gh-content-static-cache/raw/master/common/badges/donate/donate.svg)](https://github.com/remittor/donate)
